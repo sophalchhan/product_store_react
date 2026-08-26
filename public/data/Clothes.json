@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "price": 59.99,
+    "description": "High-quality wireless headphones with clear sound and noise cancellation.",
+    "image": "https://picsum.photos/seed/headphones/400/300"
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "price": 89.99,
+    "description": "Modern smartwatch with fitness tracking, heart rate monitoring, and notifications.",
+    "image": "https://picsum.photos/seed/smartwatch/400/300"
+  },
+  {
+    "id": 3,
+    "name": "Laptop",
+    "price": 799.99,
+    "description": "Powerful laptop suitable for studying, working, programming, and entertainment.",
+    "image": "https://picsum.photos/seed/laptop/400/300"
+  },
+  {
+    "id": 4,
+    "name": "Smartphone",
+    "price": 499.99,
+    "description": "Modern smartphone with a high-resolution display and powerful camera.",
+    "image": "https://picsum.photos/seed/smartphone/400/300"
+  },
+  {
+    "id": 5,
+    "name": "Bluetooth Speaker",
+    "price": 45.99,
+    "description": "Portable Bluetooth speaker with powerful sound and long battery life.",
+    "image": "https://picsum.photos/seed/speaker/400/300"
+  },
+  {
+    "id": 6,
+    "name": "Gaming Mouse",
+    "price": 35.99,
+    "description": "High-precision gaming mouse with adjustable DPI and customizable buttons.",
+    "image": "https://picsum.photos/seed/gamingmouse/400/300"
+  },
+  {
+    "id": 7,
+    "name": "Mechanical Keyboard",
+    "price": 69.99,
+    "description": "RGB mechanical keyboard designed for gaming, programming, and typing.",
+    "image": "https://picsum.photos/seed/keyboard/400/300"
+  },
+  {
+    "id": 8,
+    "name": "Tablet",
+    "price": 299.99,
+    "description": "Lightweight tablet with a large display for entertainment and study.",
+    "image": "https://picsum.photos/seed/tablet/400/300"
+  },
+  {
+    "id": 9,
+    "name": "Digital Camera",
+    "price": 549.99,
+    "description": "Compact digital camera capable of capturing high-quality photos and videos.",
+    "image": "https://picsum.photos/seed/camera/400/300"
+  },
+  {
+    "id": 10,
+    "name": "Backpack",
+    "price": 39.99,
+    "description": "Durable backpack with multiple compartments for school, work, and travel.",
+    "image": "https://picsum.photos/seed/backpack/400/300"
+  },
+  {
+    "id": 11,
+    "name": "Running Shoes",
+    "price": 79.99,
+    "description": "Comfortable running shoes designed for sports, exercise, and daily activities.",
+    "image": "https://picsum.photos/seed/runningshoes/400/300"
+  },
+  {
+    "id": 12,
+    "name": "Sunglasses",
+    "price": 29.99,
+    "description": "Stylish sunglasses with UV protection for outdoor activities.",
+    "image": "https://picsum.photos/seed/sunglasses/400/300"
+  },
+  {
+    "id": 13,
+    "name": "Travel Mug",
+    "price": 24.99,
+    "description": "Insulated travel mug that keeps drinks hot or cold for several hours.",
+    "image": "https://picsum.photos/seed/travelmug/400/300"
+  },
+  {
+    "id": 14,
+    "name": "Water Bottle",
+    "price": 19.99,
+    "description": "Reusable stainless steel water bottle with a leak-proof lid.",
+    "image": "https://picsum.photos/seed/waterbottle/400/300"
+  },
+  {
+    "id": 15,
+    "name": "Desk Lamp",
+    "price": 32.99,
+    "description": "Adjustable LED desk lamp suitable for studying, reading, and working.",
+    "image": "https://picsum.photos/seed/desklamp/400/300"
+  },
+  {
+    "id": 16,
+    "name": "Power Bank",
+    "price": 49.99,
+    "description": "Portable power bank with high capacity for charging mobile devices.",
+    "image": "https://picsum.photos/seed/powerbank/400/300"
+  },
+  {
+    "id": 17,
+    "name": "USB Flash Drive",
+    "price": 15.99,
+    "description": "Compact USB flash drive for storing and transferring files quickly.",
+    "image": "https://picsum.photos/seed/usbdrive/400/300"
+  },
+  {
+    "id": 18,
+    "name": "Computer Monitor",
+    "price": 229.99,
+    "description": "Full HD computer monitor with a sharp display and vibrant colors.",
+    "image": "https://picsum.photos/seed/monitor/400/300"
+  },
+  {
+    "id": 19,
+    "name": "Wireless Charger",
+    "price": 27.99,
+    "description": "Fast wireless charging pad compatible with modern smartphones.",
+    "image": "https://picsum.photos/seed/wirelesscharger/400/300"
+  },
+  {
+    "id": 20,
+    "name": "Smart TV",
+    "price": 649.99,
+    "description": "Large smart TV with streaming apps, high-quality picture, and built-in Wi-Fi.",
+    "image": "https://picsum.photos/seed/smarttv/400/300"
+  }
+]
